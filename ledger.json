@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T03:00:54Z",
+ "generated_at": "2026-12-02T03:00:59Z",
  "entries": [
   {
    "seq": "000001",
@@ -4587,8 +4587,8 @@
     "thesis": "Liquid-ETF momentum rotation: top 5 of a 15-ETF liquid universe by trailing-quarter relative momentum with a long-term trend filter, as of 2026-10-26."
    },
    "grade": {
-    "status": "open",
-    "mean_return_pct": -7.36,
+    "status": "closed",
+    "mean_return_pct": -6.98,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -4644,7 +4644,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -6.36,
+    "mean_return_pct": -5.75,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -4700,7 +4700,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -4.16,
+    "mean_return_pct": -3.53,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -4751,7 +4751,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -2.15,
+    "mean_return_pct": -1.79,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -4802,7 +4802,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": 0.25,
+    "mean_return_pct": 0.64,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -4853,7 +4853,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -0.47,
+    "mean_return_pct": -0.09,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -4909,7 +4909,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -1.01,
+    "mean_return_pct": -0.94,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -4955,7 +4955,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -1.66,
+    "mean_return_pct": -1.55,
     "n_graded": 3,
     "n_instruments": 3
    }
@@ -5001,7 +5001,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -2.21,
+    "mean_return_pct": -2.1,
     "n_graded": 3,
     "n_instruments": 3
    }
@@ -5057,7 +5057,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -1.97,
+    "mean_return_pct": -2.15,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -5113,7 +5113,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -2.15,
+    "mean_return_pct": -2.33,
     "n_graded": 5,
     "n_instruments": 5
    }
@@ -5164,7 +5164,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -1.61,
+    "mean_return_pct": -1.55,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -5215,7 +5215,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": -1.61,
+    "mean_return_pct": -1.55,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -5266,7 +5266,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": 0.29,
+    "mean_return_pct": 0.35,
     "n_graded": 4,
     "n_instruments": 4
    }
@@ -5312,7 +5312,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": 1.06,
+    "mean_return_pct": 1.33,
     "n_graded": 3,
     "n_instruments": 3
    }
@@ -5358,7 +5358,7 @@
    },
    "grade": {
     "status": "open",
-    "mean_return_pct": 1.6,
+    "mean_return_pct": 1.88,
     "n_graded": 3,
     "n_instruments": 3
    }
@@ -5573,9 +5573,9 @@
     "thesis": "Liquid-ETF momentum rotation: top 1 of a 15-ETF liquid universe by trailing-quarter relative momentum with a long-term trend filter, as of 2026-11-25."
    },
    "grade": {
-    "status": "pending",
-    "mean_return_pct": null,
-    "n_graded": 0,
+    "status": "open",
+    "mean_return_pct": 0.0,
+    "n_graded": 1,
     "n_instruments": 1
    }
   },
@@ -5612,6 +5612,47 @@
     "portfolio": "research",
     "signal_id": "TAL-000104",
     "thesis": "Liquid-ETF momentum rotation: top 2 of a 15-ETF liquid universe by trailing-quarter relative momentum with a long-term trend filter, as of 2026-11-27."
+   },
+   "grade": {
+    "status": "pending",
+    "mean_return_pct": null,
+    "n_graded": 0,
+    "n_instruments": 2
+   }
+  },
+  {
+   "seq": "000105",
+   "signal_id": "TAL-000105",
+   "committed_at": "2026-12-02T03:00:13Z",
+   "prev_hash": "8ac8648bda1db0de3c29097c53bacf318a8a5c1f4edd29f4db78e2a451738b90",
+   "hash": "79e5255a4b63ab8467e70f6d8ce13d03728e2474631b83879c33f05dcbf4b75f",
+   "signal": {
+    "action": "watchlist",
+    "asof": "2026-11-30",
+    "committed_at": "2026-12-02T03:00:13Z",
+    "execution_window": {
+     "end": "2026-12-04",
+     "start": "2026-12-03"
+    },
+    "exit_rules": {
+     "review": "weekly",
+     "time_stop_days": 21
+    },
+    "instruments": [
+     {
+      "direction": "long",
+      "rank": 1,
+      "symbol": "IGF"
+     },
+     {
+      "direction": "long",
+      "rank": 2,
+      "symbol": "SGOV"
+     }
+    ],
+    "portfolio": "research",
+    "signal_id": "TAL-000105",
+    "thesis": "Liquid-ETF momentum rotation: top 2 of a 15-ETF liquid universe by trailing-quarter relative momentum with a long-term trend filter, as of 2026-11-30."
    },
    "grade": {
     "status": "pending",
